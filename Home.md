@@ -14,7 +14,7 @@
 
 [Non-Functional Requirements](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Non-Functional-Requirements-List)
 
-[Use Cases](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Use-Cases)
+[Use Cases](https://github.com/gopi1506/GDP_Team05/wiki/Use-cases)
 
 [UI Sketches](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/UI-Sketches)
 
