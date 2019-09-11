@@ -4,7 +4,7 @@
 
 [About the developers ](https://github.com/gopi1506/GDP_Team05/wiki/About-the-Developers)
 
-[Problem Statement](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Problem-Statement)
+[Problem Statement](https://github.com/gopi1506/GDP_Team05/wiki/Problem-Statement)
 
 ### Design:
 
