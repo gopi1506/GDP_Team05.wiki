@@ -8,7 +8,7 @@
 
 ### Design:
 
-[Usability Testing Preparation](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Usability-Testing-Preparation)
+[Usability Testing Preparation](https://github.com/gopi1506/GDP_Team05/wiki/Usability-Testing-Preparation)
 
 [Functional Requirements](https://github.com/gopi1506/GDP_Team05/wiki/Functional-Requirements-List)
 
