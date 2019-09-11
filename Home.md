@@ -10,9 +10,9 @@
 
 [Usability Testing Preparation](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Usability-Testing-Preparation)
 
-[Functional Requirements](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Functional-Requirements-List)
+[Functional Requirements](https://github.com/gopi1506/GDP_Team05/wiki/Functional-Requirements-List)
 
-[Non-Functional Requirements](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Non-Functional-Requirements-List)
+[Non-Functional Requirements](https://github.com/gopi1506/GDP_Team05/wiki/Non-Functional-Requirements-List)
 
 [Use Cases](https://github.com/gopi1506/GDP_Team05/wiki/Use-cases)
 
