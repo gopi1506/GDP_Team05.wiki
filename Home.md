@@ -23,9 +23,9 @@
 [Usability Test Design](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Usability-Test-Design)
 
 
-### Meeting Minutes:
+### Minutes Of Meeting:
 
-[Meeting Minutes](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Meeting-Minutes)
+[Minutes Of Meeting](https://github.com/gopi1506/GDP_Team05/wiki/Minutes-Of-Meeting---MOM)
 
 
 ### Development:
