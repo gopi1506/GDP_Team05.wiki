@@ -1,18 +1,18 @@
 **Navigation Links**
 
-[MOM 01](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Meeting-Minutes#minutes-of-meeting---01)
+[MOM 01](https://github.com/gopi1506/GDP_Team05/wiki/Minutes-Of-Meeting---MOM#minutes-of-meeting---01)
 
-[MOM 02](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Meeting-Minutes#minutes-of-meeting---02)
+[MOM 02](https://github.com/gopi1506/GDP_Team05/wiki/Minutes-Of-Meeting---MOM#minutes-of-meeting---02)
 
-[MOM 03](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Meeting-Minutes#minutes-of-meeting---03)
+[MOM 03](https://github.com/gopi1506/GDP_Team05/wiki/Minutes-Of-Meeting---MOM#minutes-of-meeting---03)
 
-[MOM 04](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Meeting-Minutes#minutes-of-meeting---04)
+[MOM 04](https://github.com/gopi1506/GDP_Team05/wiki/Minutes-Of-Meeting---MOM#minutes-of-meeting---04)
 
-[MOM 05](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Meeting-Minutes#minutes-of-meeting---05)
+[MOM 05](https://github.com/gopi1506/GDP_Team05/wiki/Minutes-Of-Meeting---MOM#minutes-of-meeting---05)
 
-[MOM 06](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Meeting-Minutes#minutes-of-meeting---06)
+[MOM 06](https://github.com/gopi1506/GDP_Team05/wiki/Minutes-Of-Meeting---MOM#minutes-of-meeting---06)
 
-[MOM 07](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Meeting-Minutes#minutes-of-meeting---07)
+[MOM 07](https://github.com/gopi1506/GDP_Team05/wiki/Minutes-Of-Meeting---MOM#minutes-of-meeting---07)
 
 ### Minutes Of Meeting - 01
 
