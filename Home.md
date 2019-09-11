@@ -18,7 +18,7 @@
 
 [UI Sketches](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/UI-Sketches)
 
-[Data Management Plan](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Data-Management-Plan)
+[Data Management Plan](https://github.com/gopi1506/GDP_Team05/wiki/Data-Management-Plan)
 
 [Usability Test Design](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Usability-Test-Design)
 
