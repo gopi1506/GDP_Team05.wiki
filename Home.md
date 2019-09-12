@@ -43,4 +43,4 @@
 [Toolchain/PM Catchup](https://github.com/gopi1506/GDP_Team05/wiki/Toolchain)
 
 ### Documentation:
-[Database Setup](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Database-Setup)
+[Database Setup](https://github.com/gopi1506/GDP_Team05/wiki/Database-Setup)
