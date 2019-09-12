@@ -32,7 +32,7 @@
 
 [Iteration-01](https://github.com/gopi1506/GDP_Team05/wiki/Iteration-1)
 
-[RoadMap](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Road-Map-for-GDP)
+[RoadMap](https://github.com/gopi1506/GDP_Team05/wiki/RoadMap)
 
 [Iteration Plan: Week 1](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Iteration-Plan:-Week-1)
 
