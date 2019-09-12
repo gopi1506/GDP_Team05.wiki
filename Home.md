@@ -36,9 +36,9 @@
 
 [Iteration Plan - Week 1](https://github.com/gopi1506/GDP_Team05/wiki/Iteration-Plan-Week-1)
 
-[Iteration Plan: Week 2](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Iteration-Plan:-Week-2)
+[Iteration Plan - Week 2](https://github.com/gopi1506/GDP_Team05/wiki/Iteration-Plan-Week-2)
 
-[Iteration Plan: Week 3](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Iteration-Plan:-Week-3)
+[Iteration Plan - Week 3](https://github.com/gopi1506/GDP_Team05/wiki/Iteration-Plan-Week-3)
 
 [Toolchain/PM Catchup](https://github.com/gopi1506/GDP_Team05/wiki/Toolchain)
 
