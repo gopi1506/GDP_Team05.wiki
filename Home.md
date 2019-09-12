@@ -20,7 +20,7 @@
 
 [Data Management Plan](https://github.com/gopi1506/GDP_Team05/wiki/Data-Management-Plan)
 
-[Usability Test Design](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Usability-Test-Design)
+[Usability Test Design](https://github.com/gopi1506/GDP_Team05/wiki/Usability-Testing-Design)
 
 
 ### Minutes Of Meeting:
