@@ -183,7 +183,7 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![Instructor_CreateClass.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Instructor_CreateClass.PNG)
+![Instructor_CreateClass.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Instructor_CreateClass.PNG)
 
 
 ### Use Case 10: Creating codeword set by an instructor
@@ -204,7 +204,7 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![Create codeword set](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Instructor_Create%20codeword%20set.PNG)
+![Create codeword set](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Instructor_Create%20codeword%20set.PNG)
 
 
 ### Use Case 11: Upload codeword set file by an instructor
@@ -226,7 +226,7 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![Upload codeword set file ](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Instructor_upload%20codeword%20set%20file.PNG)
+![Upload codeword set file ](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Instructor_upload%20codeword%20set%20file.PNG)
 
 
 ### Use Case 12: Upload students file by an instructor
@@ -248,7 +248,7 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![Instructor Upload student file](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Instructor_upload%20student%20file.PNG)
+![Instructor Upload student file](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Instructor_upload%20student%20file.PNG)
 
 ### Use Case 13: Editing a class by an instructor
 
@@ -268,7 +268,7 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![Instructor edit](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Instructor_Edit%20Class.PNG)
+![Instructor edit](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Instructor_Edit%20Class.PNG)
 
 
 
@@ -289,7 +289,7 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![Random Codeword distribution](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Instructor_Randomly%20distribute%20codeword.PNG)
+![Random Codeword distribution](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Instructor_Randomly%20distribute%20codeword.PNG)
 
 ### Use Case 15: Display codeword sets for an instructor
 
@@ -310,7 +310,7 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![Display codeword set ](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Instructor_display%20codeword%20set.PNG)
+![Display codeword set ](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Instructor_display%20codeword%20set.PNG)
 
 ### Use Case 16: Editing  codeword set by an instructor
 
@@ -329,7 +329,7 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![Instructor edit codeword set](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Instructor_Edit%20Codeword.PNG)
+![Instructor edit codeword set](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Instructor_Edit%20Codeword.PNG)
 
 ### Use Case 17: Student view for an instructor
 
@@ -348,7 +348,7 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![Student dashboard](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Instructor_Student%20Dashboard.PNG)
+![Student dashboard](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Instructor_Student%20Dashboard.PNG)
 
 ### Use Case 18: Instructor requests approval by an admin
  
@@ -368,7 +368,7 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![AdminApproval.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/AdminApproval.PNG)
+![AdminApproval.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/AdminApproval.PNG)
 
 ### Use Case 19: Admin deletes inactive users
 
@@ -387,7 +387,7 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![Admin_manageProfile.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Admin_manageProfile.PNG)
+![Admin_manageProfile.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Admin_manageProfile.PNG)
 
 ### Use Case 20: Admin Permissions
 
@@ -406,4 +406,4 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![Admin_permission.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Admin_permission.PNG)
+![Admin_permission.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Admin_permission.PNG)
