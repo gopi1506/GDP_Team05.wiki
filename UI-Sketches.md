@@ -2,18 +2,18 @@
 
 ### **Main Page/Login Page:**
 
-![MainPage.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/MainPage.PNG)
+![MainPage.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/User_LoginPage.PNG)
 
 ### **Password Reset Page:**
 
-![ResetPasswordPage.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/ResetPasswordPage.PNG)
+![ResetPasswordPage.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/User_ResetPasswordPage.PNG)
 
-![ResetPasswordPage2.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/ResetPasswordPage2.PNG)
+![ResetPasswordPage2.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/User_ResetPasswordPage2.PNG)
 
 
 ### **Registration Page:**
 
-![RegistrationPage.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/RegistrationPage.PNG)
+![RegistrationPage.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/User_RegistrationPage.PNG)
 
 ### **Student Home Page:**
 
