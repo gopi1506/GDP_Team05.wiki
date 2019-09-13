@@ -3,12 +3,12 @@
 | SI.NO    |                            Requirement                                          | Priority | Use Case Mapping |
 | -------- | ------------------------------------------------------------------------------  | :------: | :--------------: 
 |   **1**  |                 **Functional requirements for the user management**                       |          |               
-|    1.1   | The system SHALL allow the user to register successfully by entering an email id, full name, password and confirm password.  |    | [Use Case 1](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Use-Cases#use-case-1-sign-up)                
-|    1.2   | The system SHALL require user email verification.                            |      |   [Use Case 1](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Use-Cases#use-case-1-sign-up)             
-|    1.3   | The system SHALL allow already registered user to log in successfully.       |    | [Use Case 2](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Use-Cases#use-case-2-login)             
-|    1.4   | The system SHALL NOT allow the user to register with the already existing or registered email Id.| | [Use Case 1](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Use-Cases#use-case-1-sign-up)        | 
-|    1.5   | The system SHALL show an alert message to the user after entering an incorrect username/password. | | [Use Case 2](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Use-Cases#use-case-2-login)
-|    1.6   | The system SHALL navigate the user to reset password page after clicking on a reset password link sent to the registered email id.  |  | [Use Case 4](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Use-Cases#use-case-4-password-reset)                 
+|    1.1   | The system SHALL allow the user to register successfully by entering an email id, full name, password and confirm password.  |    | [Use Case 1](https://github.com/gopi1506/GDP_Team05/wiki/Use-cases#use-case-1-sign-up)|
+|    1.2   | The system SHALL require user email verification.| |[Use Case 1](https://github.com/gopi1506/GDP_Team05/wiki/Use-cases#use-case-1-sign-up)|
+|    1.3   | The system SHALL allow already registered user to log in successfully.       |    | [Use Case 2](https://github.com/gopi1506/GDP_Team05/wiki/Use-cases#use-case-2-login)|
+|    1.4   | The system SHALL NOT allow the user to register with the already existing or registered email Id.| |[Use Case 1](https://github.com/gopi1506/GDP_Team05/wiki/Use-cases#use-case-1-sign-up)| 
+|    1.5   | The system SHALL show an alert message to the user after entering an incorrect username/password. | |[Use Case 2](https://github.com/gopi1506/GDP_Team05/wiki/Use-cases#use-case-2-login)|
+|    1.6   | The system SHALL navigate the user to reset password page after clicking on a reset password link sent to the registered email id.  |  | |                 
 |    1.7   | The system SHALL store the user credentials to the database.                 |   | [Use Case 1](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Use-Cases#use-case-1-sign-up) |             
 |    1.8   | The system SHALL hide the contents of the password field for the user.       |    |[Use Case 1](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Use-Cases#use-case-1-sign-up),      [Use Case 2](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Use-Cases#use-case-2-login)                                    
 |    1.9   | The system SHALL store the encrypted user password in the database for security reasons.|  |[Use Case 1](https://github.com/HarshithaChettyRagava/GDP1_Team1/wiki/Use-Cases#use-case-1-sign-up)|   
