@@ -19,7 +19,7 @@
 
 **Use case diagram:**
 
-![Registration Page](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/User_Registration.PNG)
+![Registration Use Case](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/User_Registration.PNG)
 
 
 ### Use Case 2: Login 
@@ -41,7 +41,7 @@
 
 **Use case diagram:**
 
-![Login Page](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/User_Login.JPG)
+![Login Use Case](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/User_Login.JPG)
 
 
 ### Use Case 3: Logout 
@@ -60,7 +60,7 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![Log out](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Log%20out.PNG)
+![Logout Use Case](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/User_Logout.PNG)
 
 
 ### Use Case 4: Password Reset or Forgot password
@@ -83,8 +83,7 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![Reset Password](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Reset.PNG)
-
+![Reset Password Use Case](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/User_ResetPassword.PNG)
 
 
 ### Use Case 5: Student obtains a code word
