@@ -14,7 +14,7 @@ We are going to store the data related to Admin, Admin Log, Instructor, Instruct
 We are planning to use a relational database like Mysql.
 
 #### **ER diagram:**
-![DatamanagementPlan.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/DatamanagementPlan.png)
+![DatamanagementPlan.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/DatamanagementPlan.png)
 
 #### **Initial plans to secure your data, including access restriction:**
 * Admin access will be restricted using a strong username and password.
