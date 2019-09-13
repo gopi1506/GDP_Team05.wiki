@@ -19,7 +19,7 @@
 
 **Use case diagram:**
 
-![Sign up](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Sign%20Up.PNG)
+![Registration Page](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/User_Registration.PNG)
 
 
 ### Use Case 2: Login 
