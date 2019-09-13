@@ -105,7 +105,7 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![Student get Codeword](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Student_Get%20codeword.PNG)
+![Get Student Codeword](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Student_Get%20codeword.PNG)
 
 
 ### Use Case 6: Display course list by filtering the courses for a student
@@ -125,7 +125,7 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![Display student courses](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Student_Courses%20Display.PNG)
+![Student Courses Display](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Student_Courses%20Display.PNG)
 
 ### Use Case 7: Student request for instructor access
 
@@ -143,7 +143,7 @@ User can simply log out by clicking on the logout button which is available on t
 2. A student can click on the request for the instructor access and those request will go to the admin pool(FR 2.7).
 
 **Use case Diagram:**
-![Instructor Access](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/Instructor%20Access.PNG)
+![Student to Instructor Access](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Student_Instructor%20Access.PNG)
 
 ### Use Case 8: Display classes for an Instructor
 
@@ -163,7 +163,7 @@ User can simply log out by clicking on the logout button which is available on t
 
 **Use case Diagram:**
 
-![InstructorDisplayClasses.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Usecases/Modified%20Usecases/InstructorDisplayClasses.PNG)
+![Instructor Display Classes.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Instructor_DisplayClasses.PNG)
 
 ### Use Case 9: Creating a class by an instructor
 
