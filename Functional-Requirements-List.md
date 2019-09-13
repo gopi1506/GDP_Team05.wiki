@@ -68,7 +68,7 @@
 |   **8**  |                 **Functional requirements for an Admin**                                             
 |    8.1   | The system SHALL NOT allow the admin to create classes. |   | [Use Case 20](https://github.com/gopi1506/GDP_Team05/wiki/Use-cases#use-case-20-admin-permissions)|
 |    8.2   | The system SHALL allow the admin to accept/reject the instructor requests on admin dashboard.| | [Use Case 18](https://github.com/gopi1506/GDP_Team05/wiki/Use-cases#use-case-18-instructor-requests-approval-by-an-admin)|
-|    8.3   | The system SHALL allow the admin to revoke instructor privileges.|  | |
+|    8.3   | The system SHALL allow the admin to revoke instructor privileges.|[Use Case 21](https://github.com/gopi1506/GDP_Team05/wiki/Use-cases#use-case-21-revoke-instructor-privilege) |
 |    8.4   | The system SHALL NOT allow the admin to register.| |[Use Case 1](https://github.com/gopi1506/GDP_Team05/wiki/Use-cases#use-case-1-sign-up) |
 |    8.5   | The system SHALL NOT allow the admin to delete and edit the classes. | | [Use Case 20](https://github.com/gopi1506/GDP_Team05/wiki/Use-cases#use-case-20-admin-permissions)|
 |    8.6   | The system SHOULD NOT allow the admin to delete students.| |[Use Case 20](https://github.com/gopi1506/GDP_Team05/wiki/Use-cases#use-case-20-admin-permissions) |
