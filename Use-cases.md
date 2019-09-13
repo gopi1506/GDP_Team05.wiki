@@ -407,3 +407,21 @@ User can simply log out by clicking on the logout button which is available on t
 **Use case Diagram:**
 
 ![Admin_permission.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Admin_permission.PNG)
+
+### Use Case 21: Revoke Instructor privilege 
+
+**Goal:** Admin can revoke instructor privilege
+
+**Primary Actor:** Admin
+
+**Scope:** System
+
+**Level:** Secondary function
+
+**Action Sequence:**
+1.  Admin login to the system(FR 3.1, 3.5).
+2.  The system will allow the admin to revoke instructor privilege.
+
+**Use case Diagram:**
+
+![Revoke.JPG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/Use%20Cases/Revoke.JPG)
