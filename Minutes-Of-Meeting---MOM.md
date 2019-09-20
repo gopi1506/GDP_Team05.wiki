@@ -347,3 +347,22 @@ Client reviewed the functional requirements hard copy and provided suggestions:
 11. The system SHALL automatically delete the inactive users in the background who are for a longer period of time (Need to provide for what time period).
 
 **Meeting end time:** 3:25 PM
+--------------------------------------------------------------------------------------------------------------------------
+
+### Minutes Of Meeting - 08
+
+**Date:** 09/18/2019   
+
+**Time:** 12:05 PM
+
+**Attendees:**
+*	Charles Hoot 
+*	Gopi Amara
+*	Vinay Linginedi
+*	Harika Naidu
+
+**Agenda:** To get the client view on instructor dashboard.
+
+**Notes:**
+Client reviewed the instructor dashboard and asked to change the following changes:
+1.  
