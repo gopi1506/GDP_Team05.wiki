@@ -342,7 +342,7 @@ Client reviewed the functional requirements hard copy and provided suggestions:
 6. The system SHALL allow the instructor to create a class in which he may provide optional details such as course start and end default dates, course start, and end survey link functional requirement must be after the 3.1 functional requirement.
 7. Need to be specific about the user editing the codeword set until a certain point(until the codeword set is frozen).
 8. While grouping the functional requirement the hard and soft rules functional requirements need to be after the codeword set functional requirements.
-9. Client requested not to use any API for the list of the codewords that need to be allowed for the instructor and admin while creating the codeword sets.
+9. The client requested not to use any API for the list of the codewords that need to be allowed for the instructor and admin while creating the codeword sets.
 10. The system shall allow all the codewords to lower case.
 11. The system SHALL automatically delete the inactive users in the background who are for a longer period of time (Need to provide for what time period).
 
@@ -365,4 +365,14 @@ Client reviewed the functional requirements hard copy and provided suggestions:
 
 **Notes:**
 Client reviewed the instructor dashboard and asked to change the following changes:
-1.  
+1.  Need to change the CSS styling for all dashboards(background color).
+2. No signifiers on text boxes.
+3. The error messages in a login page to be better when logging into the site fails.
+4. Should display frequently used functions first.
+5. Date picker must go away once the selection of start and end dates of the course are done.
+6. After the student's file is selected the system should display the count of the students in that file.
+7. The start and end dates of the courses should be displayed in a particular course tab for the user.
+8. Hover on the course tabs needs to inform the instructor that he/she can edit or delete a course.
+
+**Meeting end time:** 12:25 PM
+--------------------------------------------------------------------------------------------------------------------------
