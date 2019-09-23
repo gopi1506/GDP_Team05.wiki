@@ -17,11 +17,11 @@
 
 ### **Student Home Page:**
 
-![StudentHomePage.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/StudentHomePage.PNG)
+![StudentHomePage.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/Student_HomePage.PNG)
 
 ### **Student Home Mobile View:**
 
-![MobileStudentHome.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/MobileStudentHome.PNG)
+![MobileStudentHome.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/Student_MobileHome.PNG)
 
 ### **Instructor Home Page:**
 
