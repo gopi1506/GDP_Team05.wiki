@@ -41,11 +41,11 @@
 
  ###  **Display Codeword Set:**
 
-![DisplayCodewordSet.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/DisplayCodewordSet.PNG)
+![DisplayCodewordSet.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/Instructor_DisplayCodewordSet.PNG)
 
  ###  **Display Codeword Set Mobile View:**
 
-![MobileDisplayCodeword.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/MobileDisplayCodeword.PNG)
+![MobileDisplayCodeword.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/Instructor_MobileDisplayCodeword.PNG)
 
 
 ###  **Display Codewords:**
