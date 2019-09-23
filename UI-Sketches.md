@@ -25,11 +25,11 @@
 
 ### **Instructor Home Page:**
 
-![InstructorHomePage.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/InstructorHomePage.PNG)
+![InstructorHomePage.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/Instructor_HomePage.PNG)
 
 ### **Instructor Home Mobile View:**
 
-![MobileInstructorHomePage.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/MobileInstructorHomePage.PNG)
+![MobileInstructorHomePage.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/Instructor_MobileHomePage.PNG)
 
 
 ### **Instructor Edit Me Page:**
