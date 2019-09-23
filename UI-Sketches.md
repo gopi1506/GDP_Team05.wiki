@@ -31,14 +31,13 @@
 
 ![MobileInstructorHomePage.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/Instructor_MobileHomePage.PNG)
 
+### **Instructor Create Class Page:**
+
+![Instructor_CreatePopUp.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/Instructor_CreateClass.PNG)
 
 ### **Instructor Edit Me Page:**
 
-![Instructor_EditPopUp.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/Instructor_EditPopUp.PNG)
-
-### **Instructor Create Class Page:**
-
-![Instructor_CreatePopUp.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/Instructor_CreatePopUp.PNG)
+![Instructor_EditPopUp.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/Instructor_EditClass.PNG)
 
  ###  **Display Codeword Set:**
 
