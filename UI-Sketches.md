@@ -50,36 +50,36 @@
 
 ###  **Display Codewords:**
 
-![DisplayCodewords.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/DisplayCodewords.PNG)
+![DisplayCodewords.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/Instructor_DisplayCodewords.PNG)
 
 ###  **Edit Codewords:**
 
-![EditCodewords.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/EditCodewords.PNG)
+![EditCodewords.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/Instructor_EditCodewords.PNG)
 
 ### **Validate Codeword Set PopUp Page:**
 
-![ValidateCodewordPopUp.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/ValidateCodewordPopUp.PNG)
+![ValidateCodewordPopUp.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/User_ValidateCodewordPopUp.PNG)
 
 ### **Create Codeword Set Page:**
-![CreateCodewordSet.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/CreateCodewordSet.PNG)
+![CreateCodewordSet.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/Instructor_CreateCodewordSet.PNG)
 
 ### **Validate Codeword Set Page:**
 
-![ValidateodewordSet.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/ValidateodewordSet.PNG)
+![ValidateodewordSet.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/User_ValidateodewordSet.PNG)
 
 
 ### **Student Dashboard Page:**
 
-![StudentDashboard.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/StudentDashboard.PNG)
+![StudentDashboard.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/Instructor_StudentDashboardView.PNG)
 
 ### **Student Dashboard Mobile View:**
 
-![MobileStudentDashboard.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/MobileStudentDashboard.PNG)
+![MobileStudentDashboard.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/Instructor_MobileStudentView.PNG)
 
 ### **Admin Approval Page:**
 
-![AdminApprovalPage.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/AdminApprovalPage.PNG)
+![AdminApprovalPage.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/Admin_ApprovalPage.PNG)
 
 ### **Admin Manage Profile Page**
 
-![ManageProfile.PNG](https://github.com/HarshithaChettyRagava/GDP1_Team1/blob/master/Documentation/Prototype/Final%20Prototypes/ManageProfile.PNG)
+![ManageProfile.PNG](https://github.com/gopi1506/GDP_Team05/blob/master/Documentation/UI%20Sketches/Admin_ManageProfile.PNG)
