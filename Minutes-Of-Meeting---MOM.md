@@ -155,7 +155,7 @@ Index|Assigned tasks| Action items| Due dates|
 * Student/Instructor must verify the email Id sent to their registered email address.
 * Reset password using verifying link via email.
 * Client does not want to use security questions to reset the password.
-* Client wants to use an app in mobile to view the existing classes.
+* Client wants to use an app on mobile to view the existing classes.
 * Clients wants to use mobile mainly to edit a class/codeword. Also, for adding a student.
 * He wants to check statistics whether the class has picked codewords or not.
 * He doesn't want to create a codeword set or a class in mobile. He thinks this will be a stupid idea. 
@@ -163,7 +163,7 @@ Index|Assigned tasks| Action items| Due dates|
 * Instructor shall assign the codeword set while creating a class. 
 * Instructor cannot change the codeword set once it got assigned to a course.
 * Instructor should be given appropriate warnings while creating a class.
-* Statistics about the codewords picked up by the students should display on the instructor home page.
+* Statistics about the codewords picked up by the students should display on the instructor's home page.
 * Displaying course start/end survey link status on the instructor home page is recommended.
 * Create a class/codeword set pages should be deleted. Instead can add a create class/codeword set button in displaying classes/codeword sets pages.
 * Client wants to check how a course can be edited which was not available during UI sketches presentation. Later, it has been updated right after the client meeting.
@@ -377,4 +377,32 @@ Client reviewed the instructor dashboard and asked to change the following chang
 8. Hover on the course tabs needs to inform the instructor that he/she can edit or delete a course.
 
 **Meeting end time:** 12:25 PM
+--------------------------------------------------------------------------------------------------------------------------
+
+### Minutes Of Meeting - 09
+
+**Date:** 10/01/2019   
+
+**Time:** 02:45 PM
+
+**Attendees:**
+*	Charles Hoot 
+*	Gopi Amara
+*	Vinay Linginedi
+*	Harika Naidu
+
+**Agenda:** To get the client's view on Signup, instructor all kinds of dashboards.
+
+**Notes:**
+Client reviewed signup, login, and  instructor dashboards of all kind and asked to change the following changes:
+1. The signup button on the bottom of the login page must be visible to the user and the user shall not scroll to see it.
+2. After any invalid field filling on the signup page, the system should validate the invalid fields at the same time.
+3. The course name should be unique and meaningful and contain a section number, semester.
+4. The codewordset name should be unique from the other.
+5. Individual student records should be edited/deleted on the course detailed view.
+6. Need better popup windows for Login, Signup, course/codewordset added, and deletion of course/codeworset.
+7. The client was happy with the bootstrap-4 and the colors used for the styling also liked the mini card view to display important information on every dashboard in the application.
+
+
+**Meeting end time:** 03:00 PM
 --------------------------------------------------------------------------------------------------------------------------
