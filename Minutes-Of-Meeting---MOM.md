@@ -403,7 +403,8 @@ Client reviewed signup, login, and  instructor dashboards of all kind and asked 
 4. The codewordset name should be unique from the other.
 5. Individual student records should be edited/deleted on the course detailed view.
 6. Need better popup windows for Login, Signup, course/codewordset added, and deletion of course/codeworset.
-7. The client was happy with the bootstrap-4 and the colors used for the styling also liked the mini card view to display important information on every dashboard in the application.
+7. Need to show how students have acknowledged the course out of total number of students on the course dashboard.
+8. The client was happy with the bootstrap-4 and the colors used for the styling also liked the mini card view to display important information on every dashboard in the application.
 
 
 **Meeting end time:** 03:00 PM
