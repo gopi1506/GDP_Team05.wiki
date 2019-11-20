@@ -409,3 +409,35 @@ Client reviewed signup, login, and  instructor dashboards of all kind and asked 
 
 **Meeting end time:** 03:00 PM
 --------------------------------------------------------------------------------------------------------------------------
+
+### Pre-Thanksgiving Client Meeting
+
+**Date:** 11/19/2019   
+
+**Time:** 02:55 PM
+
+**Attendees:**
+*	Charles Hoot 
+*	Gopi Amara
+*	Vinay Linginedi
+*	Harika Naidu
+
+**Agenda:** To get the client's review on overall instructor and basic admin functionalities.
+
+**Notes:**
+Client has verified basic functionalities of instructor dashboard thru deployed link submitted and suggested the below changes:
+1. Course name and section name of these both course name should be unique and section is not a mandatory field.
+2. File format that used for assigning students to course should be mentioned for the user.
+3. Display number of hard rules and soft rules violations happened after uploading the codeword sets.
+4. Word corrections while displaying minimum length violations.
+5. Individual student records should be edited/deleted on the course detailed view.
+6. Make some separation on clickable(action) buttons from information tabs.
+
+Suggested to work on critical action flows for making more user friendly:
+
+1) Creation of course by instructor.
+2) Add students to the course.
+3) Add codeword set to course.
+4) Assign codewords to students.
+
+**Meeting end time:** 03:45 PM
