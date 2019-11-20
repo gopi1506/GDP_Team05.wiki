@@ -18,6 +18,8 @@
 
 [MOM 09](https://github.com/gopi1506/GDP_Team05/wiki/Minutes-Of-Meeting---MOM#minutes-of-meeting---09)
 
+[Pre-Thanksgiving MOM](https://github.com/gopi1506/GDP_Team05/wiki/Minutes-Of-Meeting---MOM#pre-thanksgiving-client-meeting)
+
 ### Minutes Of Meeting - 01
 
 **Date:** 6/13/2019   
