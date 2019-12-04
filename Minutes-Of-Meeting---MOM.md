@@ -443,3 +443,31 @@ Suggested to work on critical action flows for making more user friendly:
 4) Assign codewords to students.
 
 **Meeting end time:** 03:45 PM
+--------------------------------------------------------------------------------------------------------------------------
+
+### Post-Thanksgiving Client Meeting
+
+**Date:** 12/04/2019   
+
+**Time:** 02:11 PM
+
+**Attendees:**
+*	Charles Hoot 
+*	Gopi Amara
+*	Vinay Linginedi
+*	Harika Naidu
+
+**Agenda:** To get the client's feedback on core functionality.
+
+**Notes:**
+Client has verified core functionality of our application and suggested the below changes:
+1. Signup page should retain the values in the fileds if the sign up gets failed because of any field invalid value.
+2. Username should be appeared as email in login page.
+3. Sign up and login window should be fit to the screen size.
+4. File format should be specified before while uploading the file/ hints.
+5. Passwords should be encrypted in database.
+6. Soft rules page should be persistat untill the user wants to stay.
+7. Add student/codewords to course/codewords.
+8. Email verification for signup and forgot password.
+
+**Meeting end time:** 03:00 PM
