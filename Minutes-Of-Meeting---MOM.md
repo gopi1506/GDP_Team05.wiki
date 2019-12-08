@@ -20,6 +20,8 @@
 
 [Pre-Thanksgiving MOM](https://github.com/gopi1506/GDP_Team05/wiki/Minutes-Of-Meeting---MOM#pre-thanksgiving-client-meeting)
 
+[Pre-Thanksgiving MOM 02](https://github.com/gopi1506/GDP_Team05/wiki/Minutes-Of-Meeting---MOM#pre-thanksgiving-client-meeting)
+
 ### Minutes Of Meeting - 01
 
 **Date:** 6/13/2019   
@@ -445,7 +447,7 @@ Suggested to work on critical action flows for making more user friendly:
 **Meeting end time:** 03:45 PM
 --------------------------------------------------------------------------------------------------------------------------
 
-### Post-Thanksgiving Client Meeting
+### Post-Thanksgiving Client Meeting 01
 
 **Date:** 12/04/2019   
 
@@ -471,3 +473,30 @@ Client has verified core functionality of our application and suggested the belo
 8. Email verification for signup and forgot password.
 
 **Meeting end time:** 03:00 PM
+
+--------------------------------------------------------------------------------------------------------------------------
+
+### Post-Thanksgiving Client Meeting 02
+
+**Date:** 12/03/2019   
+
+**Time:** 12:15 PM
+
+**Attendees:**
+*	Charles Hoot 
+*	Gopi Amara
+*	Vinay Linginedi
+*	Harika Naidu
+
+**Agenda:** To get the client's feedback on core functionality an UI changes.
+
+**Notes:**
+Client has verified core functionality of our application and suggested the below changes in UI and layout design:
+1. Not to remove data in signup page if there is a problem in password.
+2. Username should be appeared as email in login page.
+3. Password should be encrypted in database (critical).
+4. Acknowledge in course grid should be on top right after course name.
+5. Button to delete codewords individually.
+6. Make the prompt with in no.of students and codewords before choosing files.
+
+**Meeting end time:** 12:50 PM
