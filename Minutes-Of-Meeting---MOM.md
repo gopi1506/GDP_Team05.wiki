@@ -478,7 +478,7 @@ Client has verified core functionality of our application and suggested the belo
 
 ### Post-Thanksgiving Client Meeting 02
 
-**Date:** 12/03/2019   
+**Date:** 12/05/2019   
 
 **Time:** 12:15 PM
 
@@ -500,3 +500,28 @@ Client has verified core functionality of our application and suggested the belo
 6. Make the prompt with in no.of students and codewords before choosing files.
 
 **Meeting end time:** 12:50 PM
+--------------------------------------------------------------------------------------------------------------------------
+
+### Post-Thanksgiving Client Meeting 03
+
+**Date:** 12/06/2019   
+
+**Time:** 11:15 AM
+
+**Attendees:**
+*	Charles Hoot 
+*	Gopi Amara
+*	Vinay Linginedi
+*	Harika Naidu
+
+**Agenda:** To get the client's feedback on core functionality an UI changes.
+
+**Notes:**
+Client has satisfied with core functionality of our application and suggested the below changes in UI design:
+1. Change logout UI.
+2. Add student navigation to the previous page.
+3. Warning for the codeword when the file format is wrong(mention one word per line) .
+4. Provide hints for the next steps.
+5. Soft rules report in tabular form.
+
+**Meeting end time:** 11:25 AM
