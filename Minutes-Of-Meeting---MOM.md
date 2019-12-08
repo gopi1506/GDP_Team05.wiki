@@ -20,7 +20,7 @@
 
 [Pre-Thanksgiving MOM](https://github.com/gopi1506/GDP_Team05/wiki/Minutes-Of-Meeting---MOM#pre-thanksgiving-client-meeting)
 
-[Pre-Thanksgiving MOM 02](https://github.com/gopi1506/GDP_Team05/wiki/Minutes-Of-Meeting---MOM#pre-thanksgiving-client-meeting)
+[Pre-Thanksgiving MOM 02](https://github.com/gopi1506/GDP_Team05/wiki/Minutes-Of-Meeting---MOM#post-thanksgiving-client-meeting-02)
 
 ### Minutes Of Meeting - 01
 
