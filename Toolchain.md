@@ -42,7 +42,7 @@ We are going to use MySQL Database to store our student details,user details and
 
 Steps to Clone:
 
-Clone the project using git clone and the enter the repository link https://github.com/HarshithaChettyRagava/GDP1_Team1
+Clone the project using git clone and the enter the repository link https://github.com/gopi1506/GDP_Team05
 Right-click on the cloned project and select open with code option. The entire project will be opened in visual studio.
 Developers can make any changes to the existing code.
 
